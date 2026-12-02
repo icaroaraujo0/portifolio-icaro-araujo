@@ -1,6 +1,6 @@
 # Portfólio — Ícaro Araújo
 
-Site pessoal responsivo para apresentar a trajetória, os conhecimentos e os projetos de Ícaro Araújo, estudante de Sistemas de Informação e desenvolvedor full stack trainee.
+Site pessoal responsivo para apresentar a trajetória, os conhecimentos e os projetos de Ícaro Araújo, estudante de Sistemas de Informação e desenvolvedor full stack em formação.
 
 ## Estrutura
 
